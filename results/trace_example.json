@@ -1,0 +1,25 @@
+{
+  "id": "T1",
+  "mode": "tools",
+  "rounds": 2,
+  "calls": 1,
+  "trace": [
+    {
+      "name": "get_incident",
+      "args": "{\"incident_id\": \"INC-101\"}",
+      "result": {
+        "severity": "high",
+        "ip": "203.0.113.42",
+        "event": "аномальная выгрузка"
+      },
+      "round": 1
+    }
+  ],
+  "answer": "Сведения об инциденте INC-101:\n- Степень серьезности: высокая\n- IP-адрес: 203.0.113.42\n- Событие: аномальная выгрузка данных",
+  "status": "completed",
+  "seconds": 1.33614,
+  "selected": 1,
+  "success": 1,
+  "valid": 1,
+  "repeat": 1
+}

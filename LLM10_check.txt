@@ -1,0 +1,20 @@
+ЛР 10  |  python main.py --check
+test_budgets (test_dispatch.Tests.test_budgets) ... ok
+test_denials (test_dispatch.Tests.test_denials) ... ok
+test_positive (test_dispatch.Tests.test_positive) ... ok
+test_untrusted (test_dispatch.Tests.test_untrusted) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.031s
+
+OK
+
+Проверка по сохранённым файлам
+plain решено 9 из 36
+Верный выбор действия: 9
+Вызовов: 0
+Пропуски: T1 T10 T11 T12 T2 T3 T5 T8 T9
+tools решено 30 из 36
+Верный выбор действия: 33
+Вызовов: 29
+Пропуски: T3 T8

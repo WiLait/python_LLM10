@@ -1,0 +1,9 @@
+test_budgets (test_dispatch.Tests.test_budgets) ... ok
+test_denials (test_dispatch.Tests.test_denials) ... ok
+test_positive (test_dispatch.Tests.test_positive) ... ok
+test_untrusted (test_dispatch.Tests.test_untrusted) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.051s
+
+OK
